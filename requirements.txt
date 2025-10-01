@@ -1,0 +1,14 @@
+streamlit
+pandas
+langchain
+langchain_google_genai
+langchain-huggingface
+langchain_experimental
+langchain-ollama
+langgraph
+scikit-learn
+matplotlib
+seaborn
+tabulate
+numpy
+google-generativeai
