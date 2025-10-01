@@ -5,16 +5,16 @@ Este projeto tem como objetivo desenvolver uma ferramenta para análise explorat
 ## Estrutura do Projeto
 
 
-/AnalisadorCSV
-├── /src
-│ ├── analise_estatistica_api.py
-│ ├── agente_multi.py
-│ └── interface_streamlit.py
-├── /notebooks
-│ └── exploratory_tests.ipynb
-├── requirements.txt
-├── README.md
-└── .gitignore
+/AnalisadorCSV  
+├── /src  
+│ ├── analise_estatistica_api.py  
+│ ├── agente_multi.py  
+│ └── interface_streamlit.py  
+├── /notebooks  
+│ └── exploratory_tests.ipynb  
+├── requirements.txt  
+├── README.md  
+└── .gitignore  
 
 ## Tecnologias Utilizadas
 
